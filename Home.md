@@ -4,3 +4,6 @@
 
 ### 制約事項
 Chrome でしか動作しません。 assessment wiki!
+
+### 診断結果
+[こちら](Results)
